@@ -1,0 +1,25 @@
+body {
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #dff0d8; /* նորը՝ թեթև կանաչ */
+    color: #333;
+    padding: 20px;
+}
+
+<html> Բարև, Մուրադի աշխարհ </html>
+        color: #0077cc;
+
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
